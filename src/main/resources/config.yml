@@ -1,0 +1,21 @@
+  # SwapManhunt Configuration
+  # Edit and use '/swapmanhunt reload' to apply changes.
+
+  # Allow sprinting for active runner (toggled by inactive runner using sprint key)
+  enableSprinting: true
+
+  # Allow sneaking for active runner (toggled by inactive runner using sneak key)
+  enableSneak: true
+
+  # Time interval (seconds) between runner swaps (minimum: 10)
+  swapIntervalSeconds: 60
+
+  # Location where inactive runner waits
+  holdingLocation:
+    world: world
+    x: -414
+    y: 64
+    z: 388
+
+  # Strength of blindness effect for inactive runner (1-255)
+  effectStrength: 255

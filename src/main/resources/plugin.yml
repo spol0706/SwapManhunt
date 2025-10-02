@@ -1,0 +1,19 @@
+name: SwapManhunt
+version: '1.0-SNAPSHOT'
+main: SwapManhunt.swapManhunt.SwapManhunt
+api-version: '1.21'
+authors: [ SPOL ]
+description: 스왑
+website: https://github.com/spol0706
+commands:
+  swapmanhunt:
+    description: Manage the SwapManhunt plugin (control the manhunt game and settings)
+    usage: /<command> [on|off|setrunners|startswap|reload] [args]
+    aliases: [smh, manhunt]
+permissions:
+  swapmanhunt.admin:
+    description: Allows full control over SwapManhunt plugin commands (start, stop, set runners, reload)
+    default: op
+  swapmanhunt.use:
+    description: Allows using basic SwapManhunt commands (view status or limited access)
+    default: true
